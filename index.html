@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Funkcijas un if/else</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="wrap">
+    <h1>Funkcijas un nosacījumi (if/else)</h1>
+    <p class="muted">JS funkcija ar parametru + lietotāja darbība + satura/stila maiņa</p>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Pārbaude</h2>
+
+      <label for="vards">Ievadi vārdu:</label>
+      <div class="row">
+        <input id="vards" type="text" placeholder="vards.." />
+        <button id="poga" type="button">Izpildīt</button>
+      </div>
+
+      <p id="rezultats" class="msg"></p>
+
+      <details class="hint">
+        <summary>Kas tiek izpildīts?</summary>
+        <ul>
+          <li>Funkcija <code>parbauditVardu(vards)</code> ar 1 parametru</li>
+          <li>Izsaukšana ar pogu (lietotāja darbība)</li>
+          <li><code>if/else</code> nosacījums (true/false)</li>
+          <li>Maina tekstu un stilu</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
